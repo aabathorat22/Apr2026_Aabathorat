@@ -1,0 +1,51 @@
+[200~Today’s Tasks
+Morning Online Session (2.5 Hours)
+Attended a structured online training session focused on AWS fundamentals.
+Covered important theoretical concepts and addressed multiple technical doubts.
+Actively participated in discussions and question-and-answer sessions to improve conceptual clarity.
+
+Hands-on Practice on AWS EC2 (2.5 Hours)
+Worked on practical implementation of core AWS services using EC2.
+Focused mainly on learning through hands-on experience rather than only theory.
+Topics practiced include:
+
+EC2 fundamentals such as instance creation and access
+S3 including bucket creation, object management, and permissions
+IAM covering users, roles, policies, and permission management
+
+This practice helped in understanding how AWS services interact in real environments.
+
+VPC Overview (1 Hour)
+Reviewed the basics of Amazon VPC to build foundational networking knowledge.
+Topics covered include:
+
+VPC components and overall architecture
+Subnets and basic routing concepts
+
+This session helped prepare for deeper VPC learning and implementation.
+
+Linux Fundamentals (1 Hour)
+Revised essential Linux commands and core concepts.
+Focused on basic system administration tasks and understanding file and directory permissions.
+
+Tomorrow’s Plan
+AWS VPC Detailed Learning
+Plan to study all VPC concepts in depth, including:
+
+Public and private subnets
+Route tables and routing behavior
+Internet Gateway and NAT Gateway
+Security Groups and Network ACLs
+VPC Peering
+
+The goal is to gain a strong understanding of AWS networking and security design.
+
+Hands-on Practice Using Real-Time Scenarios
+Plan to implement VPC concepts using real-world scenarios.
+Focus areas include:
+
+Designing a secure VPC architecture
+Launching and managing EC2 instances inside a VPC
+Configuring communication between public and private subnets
+
+This practice will help translate theoretical knowledge into real-time AWS implementation experience.
